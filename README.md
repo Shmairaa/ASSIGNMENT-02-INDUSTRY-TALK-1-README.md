@@ -14,7 +14,7 @@ This industry talk focuses on the connection between technology, business, and l
 
 ## 📄 Assignment Outcome
 
-[View Assignment PDF](./Assignment-2.pdf)
+[View Assignment PDF](TIS%20WEBINAR%20-%20INDUSTRY%20TALK%201.pdf)
 
 ## 🧠 Knowledge Gained
 
