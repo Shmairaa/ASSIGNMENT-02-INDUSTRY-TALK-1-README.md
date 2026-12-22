@@ -4,8 +4,6 @@
 
 📅 **Event Date:** 26 October 2026
 
-📅 **Due Date:** 11 November 2026
-
 🎤 **Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak
 
 ## 📌 Overview
